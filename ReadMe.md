@@ -86,7 +86,7 @@ I'm also working toward building more data-focused projects involving Python, SQ
 ---
 
 
-### ✍️ Random Developer Quote
+### ✍️ Thought
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
