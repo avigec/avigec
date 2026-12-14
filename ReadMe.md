@@ -85,21 +85,6 @@ I'm also working toward building more data-focused projects involving Python, SQ
 
 ---
 
-## 📊 GitHub Stats:
-
-![](https://github-readme-stats.shion.dev/api?username=avigec&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=avigec&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=avigec&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=avigec&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
 
 ### ✍️ Random Developer Quote
 
