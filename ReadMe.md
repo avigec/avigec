@@ -99,7 +99,7 @@ I'm also working toward building more data-focused projects involving Python, SQ
 
 ### 📈 Profile Visitors
 
-![](https://komarev.com/ghpvc/?username=avigec&icon=0&color=0)
+![](https://komarev.com/ghpvc/?username=avigec&color=blue)
 
 ---
 
